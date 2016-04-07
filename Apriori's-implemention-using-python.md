@@ -1,7 +1,6 @@
-'''
-Created on Mar 24, 2011
-Ch 11 code
-@author: Peter
+    '''
+
+@author: me
 '''
 from numpy import *
 def loadTestData():
@@ -117,4 +116,5 @@ for i in range(len(L)):
         print j," :"
         print suppData[j]
 rules=generateRules(L,suppData,minConf=0.5)
-'''
+            
+

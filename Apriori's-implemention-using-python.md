@@ -1,4 +1,4 @@
-'''
+`'''
 Created on Mar 24, 2011
 Ch 11 code
 @author: Peter
@@ -119,3 +119,5 @@ for i in range(len(L)):
 rules=generateRules(L,suppData,minConf=0.5)
             
 
+
+`
